@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AWS Lambda vs DigitalOcean App Platform Container Cost Calculator | CloudCostBench</title>
+  <meta name="description" content="Compare pay-per-request AWS Lambda + API Gateway against predictable container instances on DigitalOcean App Platform or Railway.">
+  <link rel="canonical" href="https://alexgootvn4-0605.github.io/ai-cloud-cost-calculator/calculators/aws-lambda-vs-digitalocean-app-platform.html">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "AWS Lambda vs DigitalOcean App Platform Container Cost Calculator",
+  "url": "https://alexgootvn4-0605.github.io/ai-cloud-cost-calculator/calculators/aws-lambda-vs-digitalocean-app-platform.html",
+  "description": "Compare pay-per-request AWS Lambda + API Gateway against predictable container instances on DigitalOcean App Platform or Railway.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+</head>
+<body>
+  
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">$C</span>
+        <span>CloudCostBench</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../calculators/llm-api-cost.html" class="">LLM APIs</a>
+        <a href="../calculators/n8n-self-host-vs-cloud.html" class="">n8n Self-Host</a>
+        <a href="../calculators/web-scraping-cost.html" class="">Web Scraping</a>
+        <a href="../calculators/serverless-edge-vs-lambda.html" class="">Edge vs Lambda</a>
+        <button id="theme-toggle" class="theme-btn" type="button">Light Mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="./serverless-edge-vs-lambda.html">SERVERLESS Calculator</a> &rsaquo; AWS Lambda vs DO Containers</div>
+      <span class="badge-pill">Serverless vs Containers</span>
+      <h1>AWS Lambda vs DigitalOcean App Platform Container Cost Calculator</h1>
+      <p class="lead">Compare pay-per-request AWS Lambda + API Gateway against predictable container instances on DigitalOcean App Platform or Railway.</p>
+    </section>
+
+    <section id="calculator-root" data-calc="serverless" data-preset='{"monthlyRequests":80000000,"avgWallMs":120,"avgCpuMs":15,"lambdaMemoryMb":1024,"payloadKb":20,"useRestApiGateway":false,"arm64":true}'></section>
+
+    <section class="section-block card seo-prose">
+      <h2>Architecture &amp; Pricing Notes</h2>
+      <ul>
+        <li>Predictable steady-state traffic often runs 2x-4x cheaper on fixed $12-$24/mo containers than pay-per-request Lambda + API Gateway.</li>
+        <li>Spiky bursty workloads (100x peak-to-idle ratio) still favor serverless functions with zero idle cost.</li>
+      </ul>
+    </section>
+
+    <section class="cta-section">
+      <h2>Recommended Infrastructure &amp; Automation Stack</h2>
+      <div id="cta-container" class="cta-grid" data-category="serverless"></div>
+    </section>
+
+    <section class="section-block">
+      <h2>Related SERVERLESS Cost Comparisons</h2>
+      <div class="link-list">
+        <a class="link-tile" href="./serverless-edge-vs-lambda.html">
+          <strong>Edge vs AWS Lambda</strong>
+          <span>Edge & Compute TCO</span>
+        </a>
+        <a class="link-tile" href="./cloudflare-workers-vs-aws-lambda-cost.html">
+          <strong>CF Workers vs AWS Lambda</strong>
+          <span>Serverless Comparison</span>
+        </a>
+        <a class="link-tile" href="./api-gateway-vs-cloudflare-edge-pricing.html">
+          <strong>API Gateway vs Edge Pricing</strong>
+          <span>API Gateway Tax</span>
+        </a>
+        <a class="link-tile" href="./high-throughput-webhook-serverless-cost.html">
+          <strong>Webhook Ingestion Cost</strong>
+          <span>Webhook Architecture</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <h2>Other Cost Calculators</h2>
+      <div class="link-list">
+        <a class="link-tile" href="./llm-api-cost.html">
+          <strong>LLM Token & API Cost</strong>
+          <span>AI API TCO</span>
+        </a>
+        <a class="link-tile" href="./n8n-self-host-vs-cloud.html">
+          <strong>n8n Self-Host vs Cloud</strong>
+          <span>Automation TCO</span>
+        </a>
+        <a class="link-tile" href="./web-scraping-cost.html">
+          <strong>Web Scraping Cost</strong>
+          <span>Data Extraction TCO</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>CloudCostBench</strong> &mdash; Transparent TCO calculators for AI, automation, scraping, and serverless infrastructure.
+      </div>
+      <div>
+        Tools &amp; Kits:
+        <a href="https://apify.com/thoughtful_jujube_nf1" target="_blank" rel="noopener noreferrer">Apify Scrapers</a> &middot;
+        <a href="https://payhip.com/DevIntelStore" target="_blank" rel="noopener noreferrer">DevIntel Store (Payhip)</a>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="../assets/app.js"></script>
+</body>
+</html>

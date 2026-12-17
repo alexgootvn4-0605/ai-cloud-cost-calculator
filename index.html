@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CloudCostBench — AI, LLM, n8n, Web Scraping & Serverless Cost Calculators</title>
+  <meta name="description" content="Free interactive cloud & AI TCO calculators: compare LLM API tokens, self-hosted n8n VPS vs Cloud, web scraping stacks, and Cloudflare Workers vs AWS Lambda.">
+  <link rel="canonical" href="https://alexgootvn4-0605.github.io/ai-cloud-cost-calculator/">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "CloudCostBench — AI, LLM, n8n, Web Scraping & Serverless Cost Calculators",
+  "url": "https://alexgootvn4-0605.github.io/ai-cloud-cost-calculator/",
+  "description": "Free interactive cloud & AI TCO calculators: compare LLM API tokens, self-hosted n8n VPS vs Cloud, web scraping stacks, and Cloudflare Workers vs AWS Lambda.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+</head>
+<body>
+  
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark">$C</span>
+        <span>CloudCostBench</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./calculators/llm-api-cost.html" class="">LLM APIs</a>
+        <a href="./calculators/n8n-self-host-vs-cloud.html" class="">n8n Self-Host</a>
+        <a href="./calculators/web-scraping-cost.html" class="">Web Scraping</a>
+        <a href="./calculators/serverless-edge-vs-lambda.html" class="">Edge vs Lambda</a>
+        <button id="theme-toggle" class="theme-btn" type="button">Light Mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge-pill">4 Interactive Calculators &middot; 16 Benchmark Scenarios</span>
+      <h1>Real Cloud, AI &amp; Automation Cost Calculators</h1>
+      <p class="lead">Model exact monthly spend before you commit to API providers, managed SaaS tiers, proxy bandwidth, or serverless architectures. Every scenario is shareable via URL and calibrated to current unit pricing.</p>
+    </section>
+
+    <section class="grid-2" style="margin-bottom:36px;">
+      <div class="card" style="display:flex; flex-direction:column; justify-content:space-between; gap:14px;">
+        <div>
+          <span class="badge-pill">AI API TCO</span>
+          <h2 style="font-size:1.25rem; margin-bottom:8px;">LLM Token & API Cost</h2>
+          <p style="color:var(--text-muted); margin:0; font-size:0.93rem;">Compare monthly and annual API spend across GPT-4o, GPT-4o-mini, Claude 3.7 Sonnet, Gemini 2.5 Pro/Flash, and DeepSeek V3/R1 with prompt caching and 50% Batch API discounts.</p>
+        </div>
+        <a class="btn-primary" href="./calculators/llm-api-cost.html">Open Interactive Calculator &rarr;</a>
+      </div>
+      <div class="card" style="display:flex; flex-direction:column; justify-content:space-between; gap:14px;">
+        <div>
+          <span class="badge-pill">Automation TCO</span>
+          <h2 style="font-size:1.25rem; margin-bottom:8px;">n8n Self-Host vs Cloud</h2>
+          <p style="color:var(--text-muted); margin:0; font-size:0.93rem;">Calculate true monthly TCO for self-hosting n8n on DigitalOcean, Vultr, Hetzner, or Railway versus execution-billed n8n Cloud and operation-billed Make.com.</p>
+        </div>
+        <a class="btn-primary" href="./calculators/n8n-self-host-vs-cloud.html">Open Interactive Calculator &rarr;</a>
+      </div>
+      <div class="card" style="display:flex; flex-direction:column; justify-content:space-between; gap:14px;">
+        <div>
+          <span class="badge-pill">Data Extraction TCO</span>
+          <h2 style="font-size:1.25rem; margin-bottom:8px;">Web Scraping Cost</h2>
+          <p style="color:var(--text-muted); margin:0; font-size:0.93rem;">Estimate monthly web scraping spend and effective CPM across Apify Pay-Per-Event Actors, BrightData Web Unlocker, and DIY headless VPS + residential/datacenter proxies.</p>
+        </div>
+        <a class="btn-primary" href="./calculators/web-scraping-cost.html">Open Interactive Calculator &rarr;</a>
+      </div>
+      <div class="card" style="display:flex; flex-direction:column; justify-content:space-between; gap:14px;">
+        <div>
+          <span class="badge-pill">Edge & Compute TCO</span>
+          <h2 style="font-size:1.25rem; margin-bottom:8px;">Edge vs AWS Lambda</h2>
+          <p style="color:var(--text-muted); margin:0; font-size:0.93rem;">Model monthly bills for Cloudflare Workers vs AWS Lambda (x86 & ARM64) + API Gateway + egress bandwidth vs DigitalOcean App Platform containers.</p>
+        </div>
+        <a class="btn-primary" href="./calculators/serverless-edge-vs-lambda.html">Open Interactive Calculator &rarr;</a>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <h2>Deploy &amp; Monetize Your Stack</h2>
+      <div id="cta-container" class="cta-grid" data-category="n8n"></div>
+    </section>
+
+    <section class="section-block">
+      <h2>LLM Token & AI API Guides</h2>
+      <div class="link-list">
+        <a class="link-tile" href="./calculators/gpt-4o-vs-claude-sonnet-cost.html">
+          <strong>GPT-4o vs Claude 3.7 Sonnet</strong>
+          <span>LLM Comparison</span>
+        </a>
+        <a class="link-tile" href="./calculators/deepseek-v3-vs-gpt-4o-cost.html">
+          <strong>DeepSeek V3 vs GPT-4o</strong>
+          <span>LLM Cost Benchmark</span>
+        </a>
+        <a class="link-tile" href="./calculators/gemini-flash-vs-gpt-4o-mini-cost.html">
+          <strong>Gemini Flash vs GPT-4o-mini</strong>
+          <span>High-Volume LLM</span>
+        </a>
+        <a class="link-tile" href="./calculators/llm-prompt-caching-batch-savings.html">
+          <strong>Prompt Caching & Batch Savings</strong>
+          <span>LLM Optimization</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <h2>n8n Self-Host & Automation Guides</h2>
+      <div class="link-list">
+        <a class="link-tile" href="./calculators/n8n-vs-make-pricing-calculator.html">
+          <strong>n8n vs Make Pricing</strong>
+          <span>Automation Comparison</span>
+        </a>
+        <a class="link-tile" href="./calculators/n8n-digitalocean-vs-n8n-cloud.html">
+          <strong>n8n DigitalOcean vs Cloud</strong>
+          <span>Self-Host Break-Even</span>
+        </a>
+        <a class="link-tile" href="./calculators/n8n-hetzner-vs-vultr-vps-cost.html">
+          <strong>Hetzner vs Vultr vs DO</strong>
+          <span>VPS Benchmark</span>
+        </a>
+        <a class="link-tile" href="./calculators/self-hosted-automation-railway-vs-vps.html">
+          <strong>Railway vs Raw VPS</strong>
+          <span>PaaS vs VPS</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <h2>Web Scraping & Proxy Guides</h2>
+      <div class="link-list">
+        <a class="link-tile" href="./calculators/apify-vs-brightdata-scraping-cost.html">
+          <strong>Apify vs BrightData</strong>
+          <span>Scraping Comparison</span>
+        </a>
+        <a class="link-tile" href="./calculators/residential-proxy-vs-datacenter-scraping-cost.html">
+          <strong>Residential vs Datacenter Proxy</strong>
+          <span>Proxy Economics</span>
+        </a>
+        <a class="link-tile" href="./calculators/puppeteer-vps-vs-managed-scraper-cost.html">
+          <strong>Puppeteer VPS vs Managed</strong>
+          <span>Browser Fleet TCO</span>
+        </a>
+        <a class="link-tile" href="./calculators/ecommerce-price-monitoring-scraping-cost.html">
+          <strong>E-Commerce Price Scraping</strong>
+          <span>E-Commerce Use Case</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <h2>Serverless Edge vs AWS Lambda Guides</h2>
+      <div class="link-list">
+        <a class="link-tile" href="./calculators/cloudflare-workers-vs-aws-lambda-cost.html">
+          <strong>CF Workers vs AWS Lambda</strong>
+          <span>Serverless Comparison</span>
+        </a>
+        <a class="link-tile" href="./calculators/aws-lambda-vs-digitalocean-app-platform.html">
+          <strong>AWS Lambda vs DO Containers</strong>
+          <span>Serverless vs Containers</span>
+        </a>
+        <a class="link-tile" href="./calculators/api-gateway-vs-cloudflare-edge-pricing.html">
+          <strong>API Gateway vs Edge Pricing</strong>
+          <span>API Gateway Tax</span>
+        </a>
+        <a class="link-tile" href="./calculators/high-throughput-webhook-serverless-cost.html">
+          <strong>Webhook Ingestion Cost</strong>
+          <span>Webhook Architecture</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>CloudCostBench</strong> &mdash; Transparent TCO calculators for AI, automation, scraping, and serverless infrastructure.
+      </div>
+      <div>
+        Tools &amp; Kits:
+        <a href="https://apify.com/thoughtful_jujube_nf1" target="_blank" rel="noopener noreferrer">Apify Scrapers</a> &middot;
+        <a href="https://payhip.com/DevIntelStore" target="_blank" rel="noopener noreferrer">DevIntel Store (Payhip)</a>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="./assets/app.js"></script>
+</body>
+</html>

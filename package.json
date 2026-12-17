@@ -1,0 +1,11 @@
+{
+  "name": "ai-cloud-cost-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Programmatic AI, LLM, n8n, Web Scraping, and Serverless Cloud Cost Calculators",
+  "scripts": {
+    "build": "node scripts/build-pages.mjs",
+    "test": "node test/verify.mjs"
+  }
+}

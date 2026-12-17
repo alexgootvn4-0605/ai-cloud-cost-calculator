@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LLM Prompt Caching & Batch API Savings Calculator | CloudCostBench</title>
+  <meta name="description" content="Quantify monthly savings from enabling prompt caching (30%-90%) and 50% asynchronous Batch API across OpenAI, Anthropic, and Google Gemini.">
+  <link rel="canonical" href="https://alexgootvn4-0605.github.io/ai-cloud-cost-calculator/calculators/llm-prompt-caching-batch-savings.html">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "LLM Prompt Caching & Batch API Savings Calculator",
+  "url": "https://alexgootvn4-0605.github.io/ai-cloud-cost-calculator/calculators/llm-prompt-caching-batch-savings.html",
+  "description": "Quantify monthly savings from enabling prompt caching (30%-90%) and 50% asynchronous Batch API across OpenAI, Anthropic, and Google Gemini.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+</head>
+<body>
+  
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">$C</span>
+        <span>CloudCostBench</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../calculators/llm-api-cost.html" class="">LLM APIs</a>
+        <a href="../calculators/n8n-self-host-vs-cloud.html" class="">n8n Self-Host</a>
+        <a href="../calculators/web-scraping-cost.html" class="">Web Scraping</a>
+        <a href="../calculators/serverless-edge-vs-lambda.html" class="">Edge vs Lambda</a>
+        <button id="theme-toggle" class="theme-btn" type="button">Light Mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="./llm-api-cost.html">LLM Calculator</a> &rsaquo; Prompt Caching & Batch Savings</div>
+      <span class="badge-pill">LLM Optimization</span>
+      <h1>LLM Prompt Caching & Batch API Savings Calculator</h1>
+      <p class="lead">Quantify monthly savings from enabling prompt caching (30%-90%) and 50% asynchronous Batch API across OpenAI, Anthropic, and Google Gemini.</p>
+    </section>
+
+    <section id="calculator-root" data-calc="llm" data-preset='{"requestsPerDay":25000,"avgInputTokens":6000,"avgOutputTokens":350,"cacheHitPercent":75,"useBatchApi":true}'></section>
+
+    <section class="section-block card seo-prose">
+      <h2>Architecture &amp; Pricing Notes</h2>
+      <ul>
+        <li>System prompts, few-shot examples, and shared knowledge bases above 1,024 tokens should always be prefix-aligned for cache hits.</li>
+        <li>Nightly analytics, catalog tagging, and evaluation suites rarely need <2s latency and capture an instant 50% discount via Batch endpoints.</li>
+      </ul>
+    </section>
+
+    <section class="cta-section">
+      <h2>Recommended Infrastructure &amp; Automation Stack</h2>
+      <div id="cta-container" class="cta-grid" data-category="llm"></div>
+    </section>
+
+    <section class="section-block">
+      <h2>Related LLM Cost Comparisons</h2>
+      <div class="link-list">
+        <a class="link-tile" href="./llm-api-cost.html">
+          <strong>LLM Token & API Cost</strong>
+          <span>AI API TCO</span>
+        </a>
+        <a class="link-tile" href="./gpt-4o-vs-claude-sonnet-cost.html">
+          <strong>GPT-4o vs Claude 3.7 Sonnet</strong>
+          <span>LLM Comparison</span>
+        </a>
+        <a class="link-tile" href="./deepseek-v3-vs-gpt-4o-cost.html">
+          <strong>DeepSeek V3 vs GPT-4o</strong>
+          <span>LLM Cost Benchmark</span>
+        </a>
+        <a class="link-tile" href="./gemini-flash-vs-gpt-4o-mini-cost.html">
+          <strong>Gemini Flash vs GPT-4o-mini</strong>
+          <span>High-Volume LLM</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <h2>Other Cost Calculators</h2>
+      <div class="link-list">
+        <a class="link-tile" href="./n8n-self-host-vs-cloud.html">
+          <strong>n8n Self-Host vs Cloud</strong>
+          <span>Automation TCO</span>
+        </a>
+        <a class="link-tile" href="./web-scraping-cost.html">
+          <strong>Web Scraping Cost</strong>
+          <span>Data Extraction TCO</span>
+        </a>
+        <a class="link-tile" href="./serverless-edge-vs-lambda.html">
+          <strong>Edge vs AWS Lambda</strong>
+          <span>Edge & Compute TCO</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>CloudCostBench</strong> &mdash; Transparent TCO calculators for AI, automation, scraping, and serverless infrastructure.
+      </div>
+      <div>
+        Tools &amp; Kits:
+        <a href="https://apify.com/thoughtful_jujube_nf1" target="_blank" rel="noopener noreferrer">Apify Scrapers</a> &middot;
+        <a href="https://payhip.com/DevIntelStore" target="_blank" rel="noopener noreferrer">DevIntel Store (Payhip)</a>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="../assets/app.js"></script>
+</body>
+</html>
